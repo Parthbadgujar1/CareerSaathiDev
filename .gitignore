@@ -1,0 +1,31 @@
+# dependencies & build output
+**/node_modules/
+client/dist/
+server/dist/
+coverage/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# runtime data
+server/storage/logs/*
+server/storage/mail/*
+!server/storage/**/.gitkeep
+
+# local tooling
+.claude/launch.json
+.claude/settings.local.json
+CLAUDE.local.md
+.vscode/
+.idea/
+
+# logs & temporary files
+*.log
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
