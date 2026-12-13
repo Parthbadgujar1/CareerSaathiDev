@@ -8,6 +8,7 @@ coverage/
 .env
 .env.*
 !.env.example
+!**/.env.example
 
 # runtime data
 server/storage/logs/*
@@ -15,11 +16,13 @@ server/storage/mail/*
 !server/storage/**/.gitkeep
 
 # local tooling
-.claude/launch.json
-.claude/settings.local.json
-CLAUDE.local.md
+.claude/
+CLAUDE*.md
 .vscode/
 .idea/
+
+# private project documentation
+/docs/
 
 # logs & temporary files
 *.log
